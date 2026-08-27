@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Ana Clara Machado Gonçalves — Software Developer</title>
+<meta name="description" content="Portfolio of Ana Clara Machado Gonçalves — Computer Science student at UCF building full-stack software. Projects, tech stack, resume and links." />
+<meta name="author" content="Ana Clara Machado Gonçalves" />
+<meta name="theme-color" content="#ff7fb0" />
+
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Ana Clara Machado Gonçalves — Software Developer" />
+<meta property="og:description" content="Full-stack projects, tech stack and resume. Bilingual: English &amp; Português." />
+<meta name="twitter:card" content="summary_large_image" />
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎀</text></svg>" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="#top" aria-label="Ana Clara — home">
+      <span class="brand__mark" aria-hidden="true">ac</span>
+      <span class="brand__text">Ana Clara<span class="brand__dot">.</span></span>
+    </a>
+
+    <nav class="nav__links" id="navLinks" aria-label="Main">
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#stack" data-i18n="nav.stack">Stack</a>
+      <a href="#projects" data-i18n="nav.projects">Projects</a>
+      <a href="#beyond" data-i18n="nav.beyond">Beyond the code</a>
+      <a href="#resume" data-i18n="nav.resume">Resume</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+
+    <div class="nav__tools">
+      <div class="lang" role="group" aria-label="Language / Idioma">
+        <button type="button" class="lang__btn is-active" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang__btn" data-lang="pt" aria-pressed="false">PT</button>
+      </div>
+      <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle dark mode">
+        <span class="icon-btn__sun" aria-hidden="true">☀</span>
+        <span class="icon-btn__moon" aria-hidden="true">☾</span>
+      </button>
+      <button type="button" class="icon-btn menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Menu">
+        <span aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<span id="top"></span>
+
+<!-- ───────────────────────── HERO ───────────────────────── -->
+<section class="hero">
+  <div class="blob blob--1" aria-hidden="true"></div>
+  <div class="blob blob--2" aria-hidden="true"></div>
+
+  <div class="wrap hero__inner">
+    <div class="hero__copy">
+      <p class="hero__hello">
+        <span class="wave" aria-hidden="true">👋</span>
+        <span class="hero__greeting" id="greeting">Olá!</span>
+      </p>
+      <h1 class="hero__name">Ana Clara<br /><span class="grad">Machado Gonçalves</span></h1>
+      <p class="hero__role" data-i18n="hero.role">Computer Science student @ UCF &middot; Full-stack developer</p>
+      <p class="hero__tagline" data-i18n="hero.tagline">
+        I build full-stack software that solves real problems — with a soft spot for pink, good books, and one-way tickets.
+      </p>
+
+      <div class="hero__cta">
+        <a class="btn btn--primary" href="#projects" data-i18n="hero.ctaProjects">See my projects</a>
+        <a class="btn btn--ghost" id="resumeBtnHero" href="#resume" data-i18n="hero.ctaResume">Resume</a>
+      </div>
+
+      <ul class="hero__socials" id="heroSocials"></ul>
+    </div>
+
+    <div class="hero__visual" aria-hidden="true">
+      <div class="polaroids">
+        <figure class="polaroid polaroid--a"><span>📚</span><figcaption data-i18n="polaroid.books">one more chapter</figcaption></figure>
+        <figure class="polaroid polaroid--b"><span>✈️</span><figcaption data-i18n="polaroid.travel">next stop?</figcaption></figure>
+        <figure class="polaroid polaroid--c"><span>🩰</span><figcaption data-i18n="polaroid.pilates">reformer o'clock</figcaption></figure>
+      </div>
+      <div class="sticker sticker--1">🇧🇷</div>
+      <div class="sticker sticker--2">⚔️</div>
+      <div class="sticker sticker--3">💗</div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track" id="marqueeTrack"></div>
+  </div>
+</section>
+
+<!-- ───────────────────────── ABOUT ───────────────────────── -->
+<section id="about" class="section reveal">
+  <div class="wrap">
+    <p class="eyebrow" data-i18n="about.eyebrow">01 — About</p>
+    <h2 class="h2" data-i18n="about.title">Nice to meet you</h2>
+
+    <div class="about">
+      <div class="about__text">
+        <p data-i18n="about.p1">I'm a Computer Science student at the University of Central Florida (Go Knights! ⚔️) with a 3.85 GPA and a real passion for building software people actually use. Most of my work lives in the MERN and LAMP stacks, somewhere between a well-designed database and a front end that feels good to click.</p>
+        <p data-i18n="about.p2">I've been a Grader TA and a WISTEM mentor at UCF, which taught me that explaining an idea clearly is half of engineering. Outside the terminal I'm usually mid-book, on a reformer, or planning the next trip — and I do all of it in two languages.</p>
+
+        <ul class="chips" id="aboutChips"></ul>
+      </div>
+
+      <aside class="about__card">
+        <h3 class="about__card-title" data-i18n="about.quickTitle">Quick facts</h3>
+        <dl class="facts" id="facts"></dl>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────────────────── STACK ───────────────────────── -->
+<section id="stack" class="section section--tint reveal">
+  <div class="wrap">
+    <p class="eyebrow" data-i18n="stack.eyebrow">02 — Tech stack</p>
+    <h2 class="h2" data-i18n="stack.title">Things I build with</h2>
+    <p class="lede" data-i18n="stack.lede">The tools I reach for most — picked up across coursework, internship work, and projects that started as “what if I just tried it?”</p>
+    <div class="stack" id="stackGrid"></div>
+  </div>
+</section>
+
+<!-- ───────────────────────── PROJECTS ───────────────────────── -->
+<section id="projects" class="section reveal">
+  <div class="wrap">
+    <p class="eyebrow" data-i18n="projects.eyebrow">03 — Projects</p>
+    <h2 class="h2" data-i18n="projects.title">Stuff I've built</h2>
+    <p class="lede" data-i18n="projects.lede">A mix of internship work, class projects, and things I built because the idea wouldn't leave me alone.</p>
+
+    <div class="filters" id="projectFilters" role="group" aria-label="Filter projects"></div>
+    <div class="projects" id="projectGrid"></div>
+  </div>
+</section>
+
+<!-- ───────────────────────── BEYOND ───────────────────────── -->
+<section id="beyond" class="section section--tint reveal">
+  <div class="wrap">
+    <p class="eyebrow" data-i18n="beyond.eyebrow">04 — Beyond the code</p>
+    <h2 class="h2" data-i18n="beyond.title">The non-technical stack</h2>
+    <p class="lede" data-i18n="beyond.lede">Because a developer is more than a list of frameworks.</p>
+
+    <div class="beyond">
+      <article class="joy joy--books">
+        <span class="joy__emoji" aria-hidden="true">📚</span>
+        <h3 data-i18n="beyond.books.title">Reading</h3>
+        <p data-i18n="beyond.books.body">Always mid-book, always looking for the next one. Fiction for the escape, non-fiction for the arguments I get to have with the author.</p>
+        <div class="shelf" aria-hidden="true">
+          <span class="spine s1"></span><span class="spine s2"></span><span class="spine s3"></span>
+          <span class="spine s4"></span><span class="spine s5"></span><span class="spine s6"></span>
+        </div>
+      </article>
+
+      <article class="joy joy--pilates">
+        <span class="joy__emoji" aria-hidden="true">🩰</span>
+        <h3 data-i18n="beyond.pilates.title">Pilates</h3>
+        <p data-i18n="beyond.pilates.body">My reset button. Turns out “small, controlled, consistent movements” is also very good advice for shipping software.</p>
+        <div class="breathe" aria-hidden="true">
+          <span class="breathe__dot"></span><span class="breathe__dot"></span>
+          <span class="breathe__dot"></span><span class="breathe__dot"></span>
+          <span class="breathe__label" data-i18n="beyond.pilates.breathe">inhale · exhale · repeat</span>
+        </div>
+      </article>
+
+      <article class="joy joy--travel">
+        <span class="joy__emoji" aria-hidden="true">✈️</span>
+        <h3 data-i18n="beyond.travel.title">Travelling</h3>
+        <p data-i18n="beyond.travel.body">Collecting stamps, ferry timetables and group-chat receipts — the last one is literally why I built TripTally.</p>
+        <div class="stamps" aria-hidden="true">
+          <span class="stamp">BR</span><span class="stamp">US</span><span class="stamp">✦</span>
+        </div>
+      </article>
+
+      <article class="joy joy--lang" id="langCard">
+        <span class="joy__emoji" aria-hidden="true">🇧🇷</span>
+        <h3 data-i18n="beyond.lang.title">Português</h3>
+        <p data-i18n="beyond.lang.body">Fluent in Portuguese and English — I think in both, debug in both, and occasionally mix them mid-sentence. Try the EN/PT switch up top; this whole site speaks two languages.</p>
+        <button type="button" class="phrase" id="phraseBtn">
+          <span class="phrase__pt" id="phrasePt">Bora codar!</span>
+          <span class="phrase__en" id="phraseEn">Let's go code!</span>
+          <span class="phrase__hint" data-i18n="beyond.lang.hint">tap for another</span>
+        </button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────────────────── RESUME ───────────────────────── -->
+<section id="resume" class="section reveal">
+  <div class="wrap">
+    <p class="eyebrow" data-i18n="resume.eyebrow">05 — Resume</p>
+    <h2 class="h2" data-i18n="resume.title">The short version</h2>
+
+    <div class="resume">
+      <ol class="timeline" id="timeline"></ol>
+
+      <aside class="resume__aside">
+        <div class="resume__card">
+          <span class="resume__icon" aria-hidden="true">📄</span>
+          <h3 data-i18n="resume.cardTitle">Full resume</h3>
+          <p data-i18n="resume.cardBody">The complete version — coursework, experience and everything that didn't fit on this page.</p>
+          <a class="btn btn--primary btn--block" id="resumeDownload" href="assets/resume/ana-clara-resume.pdf" download>
+            <span data-i18n="resume.download">Download PDF</span>
+          </a>
+          <p class="resume__note" id="resumeNote" hidden data-i18n="resume.missing">PDF coming soon — drop it in <code>assets/resume/</code>.</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────────────────── CONTACT ───────────────────────── -->
+<section id="contact" class="section section--cta reveal">
+  <div class="wrap contact">
+    <h2 class="h2 h2--center" data-i18n="contact.title">Let's build something</h2>
+    <p class="lede lede--center" data-i18n="contact.lede">Internships, collaborations, or a book recommendation — my inbox is open in English and Portuguese.</p>
+    <ul class="contact__links" id="contactLinks"></ul>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <p>
+      <span data-i18n="footer.made">Made with</span>
+      <button type="button" class="heart" id="heart" aria-label="Send a heart">💗</button><span data-i18n="footer.made2">, coffee and a lot of pink.</span>
+    </p>
+    <p class="footer__meta">&copy; <span id="year">2026</span> Ana Clara Machado Gonçalves</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
