@@ -10,13 +10,13 @@
    -------------------------------------------------------------------------- */
 const CONFIG = {
   github: 'https://github.com/anaaclra04',
-  linkedin: 'https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE',
+  linkedin: 'https://www.linkedin.com/in/anaaclra04',
   email: 'anaaclra04@gmail.com',
   location: { en: 'Orlando, Florida', pt: 'Orlando, Flórida' },
   resumePdf: 'assets/resume/ana-clara-resume.pdf'
 };
 
-const LINKEDIN_PLACEHOLDER = 'YOUR-LINKEDIN-HANDLE';
+//const LINKEDIN_PLACEHOLDER = 'anaaclra04';
 
 /* --------------------------------------------------------------------------
    2. QUICK FACTS (the little card in the About section)
