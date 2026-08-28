@@ -16,7 +16,7 @@ const CONFIG = {
   resumePdf: 'assets/resume/ana-clara-resume.pdf'
 };
 
-//const LINKEDIN_PLACEHOLDER = 'anaaclra04';
+const LINKEDIN_PLACEHOLDER = 'https://www.linkedin.com/in/anaaclra04';
 
 /* --------------------------------------------------------------------------
    2. QUICK FACTS (the little card in the About section)
